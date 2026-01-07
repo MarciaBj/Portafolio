@@ -1,0 +1,9 @@
+@mixin colores-logo {
+    .nombre {
+        color: $color-secundario;
+    }
+
+    .apellido {
+        color: $color-acento;
+    }
+}

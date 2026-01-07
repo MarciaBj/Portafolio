@@ -1,0 +1,19 @@
+footer {
+    background-color: $color-principal;
+    padding: 2rem 0;
+    text-align: center;
+    color: white;
+
+    .footer-contenido {
+        @include colores-logo;
+    
+    }
+
+        a {
+            color: white;
+    
+            &:hover {
+                color: $color-acento;
+            }
+        }
+}

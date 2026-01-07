@@ -1,0 +1,81 @@
+.navbar.bg-fondo {
+  background-color: #550340;
+}
+.navbar .logo .nombre {
+  color: #8a2be2;
+}
+.navbar .logo .apellido {
+  color: #e908c3;
+}
+.navbar .nav-link {
+  color: white;
+}
+.navbar .nav-link:hover {
+  color: #e908c3;
+}
+
+footer {
+  background-color: #550340;
+  padding: 2rem 0;
+  text-align: center;
+  color: white;
+}
+footer .footer-contenido .nombre {
+  color: #8a2be2;
+}
+footer .footer-contenido .apellido {
+  color: #e908c3;
+}
+footer a {
+  color: white;
+}
+footer a:hover {
+  color: #e908c3;
+}
+
+#inicio {
+  padding-top: 4rem;
+  padding-bottom: 4rem;
+  background: linear-gradient(135deg, #fafafa, #eeeeee);
+}
+#inicio .img-perfil {
+  border: 4px solid #ffffff;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  width: 250px;
+  height: 250px;
+  -o-object-fit: cover;
+     object-fit: cover;
+  -o-object-position: top;
+     object-position: top;
+}
+
+.text h1 {
+  font-size: 2rem;
+  text-align: center;
+}
+.text h2 {
+  font-size: 1.5rem;
+  text-align: center;
+}
+.text p {
+  text-align: justify;
+}
+
+.social-link {
+  margin-top: 2rem;
+  text-align: center;
+}
+.social-link a {
+  display: inline-block;
+  margin: 0 10px;
+  color: rgb(127, 15, 231);
+  transition: color 0.3s;
+}
+.social-link a:hover {
+  color: #e908c3;
+}
+
+#about {
+  padding-top: 4rem;
+  padding-bottom: 4rem;
+}/*# sourceMappingURL=main.css.map */

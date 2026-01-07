@@ -1,0 +1,19 @@
+// Todo relacionado con la navbar en un solo bloque
+.navbar {
+    &.bg-fondo {
+        background-color: $color-principal;
+    }
+
+    .logo {
+        @include colores-logo;
+    }
+
+    .nav-link {
+        color: white;
+
+        &:hover {
+            color: $color-acento;
+        }
+
+    }
+}
